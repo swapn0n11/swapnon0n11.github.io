@@ -720,4 +720,4 @@ footer {
 .events-header { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 0.5rem; font-family: var(--mono); font-size: 0.55rem; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
 .events-row { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 0.5rem; font-family: var(--mono); font-size: 0.6rem; color: var(--muted); padding: 0.4rem 0; border-bottom: 1px solid rgba(255,255,255,0.03); }
 .events-row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.stats-empty { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); padding: 1rem 0; }
+.stats-empty { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); padding: 1rem 0;}
