@@ -19,6 +19,7 @@ export default function Nav() {
           <Link href="/projects" className={`nav-link ${pathname === '/projects' ? 'active' : ''}`}>Projects</Link>
           <Link href="/mail" className={`nav-link ${pathname === '/mail' ? 'active' : ''}`}>Contact</Link>
           <Link href="/card" className={`nav-link ${pathname === '/card' ? 'active' : ''}`}>Card</Link>
+          <Link href="/stats" className={`nav-link ${pathname === '/stats' ? 'active' : ''}`}>Stats</Link>
         </div>
       </div>
     </nav>
