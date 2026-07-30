@@ -1,58 +1,34 @@
-import type { Metadata } from "next";
-import { Space_Mono, Syne } from "next/font/google";
-import "./globals.css";
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
-import BgLayer from "@/components/BgLayer";
-import Scanline from "@/components/Scanline";
+import type { Metadata } from 'next'
+import { DM_Mono } from 'next/font/google'
+import './globals.css'
 
-import { Analytics } from "@vercel/analytics/next"
-
-const spaceMono = Space_Mono({
-  weight: ["400", "700"],
-  variable: "--font-mono",
-  subsets: ["latin"],
-});
-
-const syne = Syne({
-  weight: ["400", "600", "800"],
-  variable: "--font-display",
-  subsets: ["latin"],
-});
+const dmMono = DM_Mono({
+  weight: ['300', '400', '500'],
+  variable: '--font-mono-var',
+  subsets: ['latin'],
+})
 
 export const metadata: Metadata = {
-  title: "Swapnonil Nandi — Founder @ Phantom Labss",
-  description: "Software developer & security researcher. Crafting privacy-first digital experiences. Founder @ Phantom Labss.",
-  icons: {
-    icon: [
-      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-    ],
-    apple: [
-      { url: "/apple-icon.png" },
-    ],
-    other: [
-      { rel: "android-chrome", url: "/android-chrome-192x192.png", sizes: "192x192" },
-      { rel: "android-chrome", url: "/android-chrome-512x512.png", sizes: "512x512" },
-    ],
+  title: 'Swapnonil Nandi — Founder @ Phantom Labss',
+  description: 'Signal in the noise. Software developer, security researcher, founder of Phantom Labss. Building privacy-first products.',
+  openGraph: {
+    title: 'Swapnonil Nandi',
+    description: 'Signal in the noise.',
+    url: 'https://swapnonil.me',
+    siteName: 'swapnonil.me',
+    locale: 'en_US',
+    type: 'website',
   },
-};
+}
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: {
+  children: React.ReactNode
+}) {
   return (
-    <html lang="en" className={`${spaceMono.variable} ${syne.variable}`}>
-      <body>
-        <BgLayer />
-        <Scanline />
-        <Nav />
-        {children}
-        <Footer />
-        <Analytics/>
-      </body>
+    <html lang="en" className={dmMono.variable}>
+      <body>{children}</body>
     </html>
   )
 }
-
