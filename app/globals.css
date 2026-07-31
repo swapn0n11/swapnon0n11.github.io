@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
-
 @font-face {
   font-family: 'Satoshi';
   src: url('/public/fonts/WEB/fonts/Satoshi-Variable.woff2') format('woff2');
@@ -62,3 +60,39 @@ body {
 .text-signal { color: var(--signal); }
 .text-muted { color: var(--muted); }
 .text-mono { color: var(--mono); }
+
+/* ── Cursor ── */
+* { cursor: none; }
+
+.cursor-ring {
+  position: fixed;
+  top: -20px; left: -20px;
+  width: 40px; height: 40px;
+  border: 1px solid var(--signal);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: width 0.3s ease, height 0.3s ease,
+              border-color 0.3s ease, background 0.3s ease,
+              top 0.3s ease, left 0.3s ease;
+  mix-blend-mode: difference;
+  will-change: transform;
+}
+
+.cursor-ring.expanded {
+  width: 60px; height: 60px;
+  top: -30px; left: -30px;
+  background: rgba(202, 255, 51, 0.08);
+  border-color: var(--signal);
+}
+
+.cursor-dot {
+  position: fixed;
+  top: -3px; left: -3px;
+  width: 6px; height: 6px;
+  background: var(--signal);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  will-change: transform;
+}

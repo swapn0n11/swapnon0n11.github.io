@@ -1,17 +1,20 @@
 export default function Home() {
   return (
-    <main style={{
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      height: '100vh',
-      fontFamily: 'var(--font-display)',
-      color: 'var(--signal)',
-      fontSize: '0.65rem',
-      letterSpacing: '0.2em',
-      textTransform: 'uppercase'
-    }}>
-      signal_initializing...
+    <main style={{ position: 'relative', zIndex: 1 }}>
+      {Array.from({ length: 5 }).map((_, i) => (
+        <div key={i} style={{
+          height: '100vh',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontFamily: 'var(--font-display)',
+          fontSize: 'clamp(3rem, 10vw, 8rem)',
+          color: 'var(--white)',
+          fontWeight: 800,
+        }}>
+          signal_{i + 1}
+        </div>
+      ))}
     </main>
   )
 }

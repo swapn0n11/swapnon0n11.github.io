@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { DM_Mono } from 'next/font/google'
 import './globals.css'
+import CustomCursor from '@/components/Cursor/CustomCursor'
+import LenisProvider from '@/components/Layout/Lenisprovider'
+import NoiseField from '@/components/WebGL/NoiseField'
 
 const dmMono = DM_Mono({
   weight: ['300', '400', '500'],
@@ -10,7 +13,7 @@ const dmMono = DM_Mono({
 
 export const metadata: Metadata = {
   title: 'Swapnonil Nandi — Founder @ Phantom Labss',
-  description: 'Signal in the noise. Software developer, security researcher, founder of Phantom Labss. Building privacy-first products.',
+  description: 'Signal in the noise. Software developer, security researcher, founder of Phantom Labss.',
   openGraph: {
     title: 'Swapnonil Nandi',
     description: 'Signal in the noise.',
@@ -28,7 +31,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={dmMono.variable}>
-      <body>{children}</body>
+      <body>
+        <CustomCursor />
+        <NoiseField />
+        <LenisProvider>
+          {children}
+        </LenisProvider>
+      </body>
     </html>
   )
 }
