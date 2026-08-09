@@ -104,17 +104,16 @@ export default function Hero() {
       {/* Bottom CTA row */}
       <div className="hero-cta-row" ref={ctaRef}>
         <p className="hero-bio">
-          Building privacy-first products at the intersection
-          of security and human experience. Signal in the noise.
+          Building privacy-first products at the intersection of security and human experience. Signal in the noise.
         </p>
         <div className="hero-cta-links">
-          <Link href="/projects" className="cta-link" data-cursor>
+          <Link href="#projects" className="cta-link" data-cursor>
             <span>VIEW WORK</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
               <path d="M5 12h14M12 5l7 7-7 7"/>
             </svg>
           </Link>
-          <Link href="/mail" className="cta-link cta-link-ghost" data-cursor>
+          <Link href="#contact" className="cta-link cta-link-ghost" data-cursor>
             <span>CONTACT</span>
           </Link>
         </div>

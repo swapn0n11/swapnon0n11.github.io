@@ -4,6 +4,9 @@ import './globals.css'
 import CustomCursor from '@/components/Cursor/CustomCursor'
 import LenisProvider from '@/components/Layout/Lenisprovider'
 import NoiseField from '@/components/WebGL/NoiseField'
+import Nav from '@/components/Layout/Nav'
+import Footer from '@/components/Sections/Footer'
+import PageTransition from '@/components/Layout/PageTransition'
 
 const dmMono = DM_Mono({
   weight: ['300', '400', '500'],
@@ -34,8 +37,12 @@ export default function RootLayout({
       <body>
         <CustomCursor />
         <NoiseField />
+        <Nav />
         <LenisProvider>
-          {children}
+          <PageTransition >
+            {children}
+          </PageTransition>
+          <Footer />
         </LenisProvider>
       </body>
     </html>
