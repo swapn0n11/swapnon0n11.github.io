@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import NoiseCard from '@/components/projects/NoiseCard'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -53,13 +54,6 @@ const projects = [
     link: 'https://swapnonil.me/stats',
   },
 ]
-
-const statusColors: Record<string, string> = {
-  ACTIVE: '#CAFF33',
-  LIVE: '#CAFF33',
-  ONGOING: '#FFA500',
-  COMPLETE: '#8888AA',
-}
 
 export default function Projects() {
   const sectionRef = useRef<HTMLElement>(null)
@@ -121,14 +115,14 @@ export default function Projects() {
   return (
     <section ref={sectionRef} id="projects" className="projects-section">
 
-      {/* Section header — outside scroll track */}
+      {/* Section header */}
       <div ref={titleRef} className="projects-header">
         <div className="signal-tag" style={{ opacity: 1 }}>
           <span className="signal-tag-dot" />
           <span>// SELECTED WORK</span>
         </div>
         <div className="projects-header-row">
-          <h2 className="projects-title">PROJECTS</h2>
+          <h2 className="projects-title">VERIFIED SIGNALS</h2>
           <div className="projects-count">
             <span className="projects-count-num">0{projects.length}</span>
             <span className="projects-count-label">TOTAL</span>
@@ -139,47 +133,10 @@ export default function Projects() {
       {/* Horizontal scroll track */}
       <div ref={trackRef} className="projects-track">
         {projects.map((project) => (
-          <a
+          <NoiseCard
             key={project.id}
-            href={project.link}
-            target="_blank"
-            rel="noopener"
-            className="project-card"
-            data-cursor
-          >
-            {/* Card top */}
-            <div className="pc-top">
-              <span className="pc-id">{project.id}</span>
-              <span
-                className="pc-status"
-                style={{ color: statusColors[project.status] }}
-              >
-                ● {project.status}
-              </span>
-            </div>
-
-            {/* Card name */}
-            <h3 className="pc-name">{project.name}</h3>
-
-            {/* Tags */}
-            <div className="pc-tags">
-              {project.tags.map(tag => (
-                <span key={tag} className="pc-tag">{tag}</span>
-              ))}
-            </div>
-
-            {/* Divider */}
-            <div className="pc-divider" />
-
-            {/* Description */}
-            <p className="pc-desc">{project.desc}</p>
-
-            {/* Footer */}
-            <div className="pc-footer">
-              <span className="pc-year">{project.year}</span>
-              <span className="pc-arrow">↗</span>
-            </div>
-          </a>
+            {...project}
+          />
         ))}
       </div>
 

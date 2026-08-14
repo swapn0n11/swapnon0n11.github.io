@@ -43,7 +43,7 @@ export default function Hero() {
     <section className="hero-section">
 
       {/* Top meta bar */}
-      <div className="hero-meta" ref={metaRef}>
+      <div className="brand-label" ref={metaRef}>
         <ScrambleText
           text="PHANTOM_LABSS // FOUNDER"
           delay={0.1}
@@ -77,19 +77,19 @@ export default function Hero() {
           />
           <div className="hero-role-wrap">
             <ScrambleText
-              text="SOFTWARE DEVELOPER"
+              text="SIGNAL RESEARCHER"
               delay={1.2}
               duration={1}
               className="hero-role"
             />
             <ScrambleText
-              text="SECURITY RESEARCHER"
+              text="PRIVACY ARCHITECT"
               delay={1.4}
               duration={1}
               className="hero-role"
             />
             <ScrambleText
-              text="PRIVACY ADVOCATE"
+              text="SYSTEMS BUILDER"
               delay={1.6}
               duration={1}
               className="hero-role"

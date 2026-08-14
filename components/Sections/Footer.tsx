@@ -13,7 +13,7 @@ export default function Footer() {
             <span className="footer-brand-text">SWAPNONIL NANDI</span>
           </div>
           <p className="footer-tagline">
-            Signal in the noise. Privacy by design.
+            Signal in the noise. Privacy by architecture.
           </p>
         </div>
 

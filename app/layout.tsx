@@ -7,6 +7,9 @@ import NoiseField from '@/components/WebGL/NoiseField'
 import Nav from '@/components/Layout/Nav'
 import Footer from '@/components/Sections/Footer'
 import PageTransition from '@/components/Layout/PageTransition'
+import AppShell from '@/components/Layout/AppShell'
+import Oscilloscope from '@/components/Layout/Oscilloscope'
+import SignalStrength from '@/components/Layout/SignalStrength'
 
 const dmMono = DM_Mono({
   weight: ['300', '400', '500'],
@@ -37,12 +40,16 @@ export default function RootLayout({
       <body>
         <CustomCursor />
         <NoiseField />
+        <Oscilloscope />
+        <SignalStrength />
         <Nav />
         <LenisProvider>
-          <PageTransition >
-            {children}
-          </PageTransition>
-          <Footer />
+          <AppShell>
+            <PageTransition >
+              {children}
+            </PageTransition>
+            <Footer />
+          </AppShell>
         </LenisProvider>
       </body>
     </html>

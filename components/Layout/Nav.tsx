@@ -56,8 +56,8 @@ export default function Nav() {
           {/* Desktop links */}
           <div className="nav-links">
             {[
-              { href: '#projects', label: 'PROJECTS' },
-              { href: '#contact', label: 'CONTACT' },
+              { href: '#projects', label: 'VERIFIED SIGNALS' },
+              { href: '#contact', label: 'OPEN CHANNEL' },
               { href: '/card', label: 'CARD' },
             ].map(({ href, label }) => (
               <Link

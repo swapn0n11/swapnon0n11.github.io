@@ -112,13 +112,13 @@ export default function Contact() {
       {/* Tag */}
       <div className="signal-tag" style={{ opacity: 1 }}>
         <span className="signal-tag-dot" />
-        <span>// CONTACT</span>
+        <span>// OPEN CHANNEL</span>
       </div>
 
       {/* Title */}
       <h2 className="contact-title">
-        LET'S BUILD<br />
-        <span className="text-signal">SOMETHING.</span>
+        LET'S OPEN A<br />
+        <span className="text-signal">CHANNEL.</span>
       </h2>
 
       {/* Two column grid */}
@@ -127,8 +127,9 @@ export default function Contact() {
         {/* Left — socials */}
         <div ref={leftRef} className="contact-left">
           <p className="contact-sub">
-            Open for freelance, collaborations,
-            and interesting problems.
+            Open for signal acquisition —
+            collaborations, research, and
+            systems worth building.
           </p>
 
           <div className="contact-links">
@@ -216,7 +217,7 @@ export default function Contact() {
                 {/* Plane */}
                 <span className={`cfv2-icon cfv2-plane ${phase === 'flying' ? 'fly-out' : ''}`}>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
                   </svg>
                 </span>
                 {/* Envelope */}
@@ -226,13 +227,13 @@ export default function Contact() {
                   ${phase === 'sending' ? 'env-out' : ''}
                 `}>
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
                   </svg>
                 </span>
                 {/* Tick */}
                 <span className={`cfv2-icon cfv2-tick ${phase === 'tick' ? 'tick-in' : ''}`}>
                   <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-                    <circle cx="11" cy="11" r="10" fill="rgba(202,255,51,0.18)" stroke="#CAFF33" strokeWidth="1.5"/>
+                    <circle cx="11" cy="11" r="10" fill="rgba(202,255,51,0.18)" stroke="#CAFF33" strokeWidth="1.5" />
                     <polyline
                       className={`tick-path ${phase === 'tick' ? 'draw' : ''}`}
                       points="6,11 9.5,14.5 16,8"

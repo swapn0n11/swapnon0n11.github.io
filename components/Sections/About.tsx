@@ -108,7 +108,7 @@ export default function About() {
       {/* Section tag */}
       <div className="signal-tag" style={{ opacity: 1 }}>
         <span className="signal-tag-dot" />
-        <span>// ABOUT</span>
+        <span>// SOURCE PROFILE</span>
       </div>
 
       {/* Two column */}
@@ -121,7 +121,7 @@ export default function About() {
             <span className="text-signal">INVISIBLE.</span>
           </h2>
           <p className="about-bio">
-            Solo founder based in India with ties to Monaco.
+            Solo founder based in India.
             I build products that protect people — not exploit them.
             Phantom Labss is my vehicle for that mission.
           </p>
@@ -149,7 +149,7 @@ export default function About() {
           <div className="about-right-block">
             <div className="about-block-label">// CURRENT FOCUS</div>
             <ScrambleText
-              text="Leaning into AI, Security, and Privacy"
+              text="PRIVACY-FIRST AI MEMORY ARCHITECTURE"
               delay={0.2}
               duration={1.2}
               className="about-focus-text"
@@ -170,15 +170,15 @@ export default function About() {
             <div className="about-currently">
               <div className="about-currently-row">
                 <span className="about-currently-dot" />
-                <span>Building Phantom Labss</span>
+                <span>Transmitting: Phantom Labss</span>
               </div>
               <div className="about-currently-row">
                 <span className="about-currently-dot" />
-                <span>Open for freelance & collaborations</span>
+                <span>Channel: Open for collaborations</span>
               </div>
               <div className="about-currently-row">
                 <span className="about-currently-dot about-currently-dot-muted" />
-                <span>Based in India</span>
+                <span>Origin: India -{'>'} Global</span>
               </div>
             </div>
           </div>

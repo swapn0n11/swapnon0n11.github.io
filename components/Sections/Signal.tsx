@@ -67,7 +67,7 @@ export default function Signal() {
             trigger: sectionRef.current,
             start: 'top 60%',
           },
-          onUpdate: function() {
+          onUpdate: function () {
             if (counterRef.current) {
               counterRef.current.textContent =
                 Math.round(this.targets()[0].val) + '%'
@@ -139,7 +139,7 @@ export default function Signal() {
             Security without surveillance. Experience without exposure.
           </p>
           <div className="signal-tags">
-            {['ZERO-KNOWLEDGE', 'OPEN SOURCE', 'PRIVACY-FIRST', 'SECURITY'].map(t => (
+            {['ZERO-KNOWLEDGE', 'SIGNAL RESEARCH', 'PRIVACY-FIRST', 'HUMAN-CENTERED'].map(t => (
               <span key={t} className="signal-chip">{t}</span>
             ))}
           </div>
