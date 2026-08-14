@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://swapnonil.me/sitemap.xml
+
+# Signal detected. Stay ghost. ♠

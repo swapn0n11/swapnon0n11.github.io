@@ -18,16 +18,21 @@ const dmMono = DM_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Swapnonil Nandi — Founder @ Phantom Labss',
-  description: 'Signal in the noise. Software developer, security researcher, founder of Phantom Labss.',
+  title: 'Swapnonil Nandi — Signal in the Noise',
+  description: 'Privacy-first systems builder. Founder @ Phantom Labss. Signal in the noise.',
   openGraph: {
-    title: 'Swapnonil Nandi',
-    description: 'Signal in the noise.',
+    title: 'Swapnonil Nandi — Signal in the Noise',
+    description: 'Privacy-first systems builder. Founder @ Phantom Labss.',
     url: 'https://swapnonil.me',
     siteName: 'swapnonil.me',
     locale: 'en_US',
     type: 'website',
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Swapnonil Nandi — Signal in the Noise',
+    description: 'Privacy-first systems builder. Founder @ Phantom Labss.',
+  }
 }
 
 export default function RootLayout({
