@@ -90,6 +90,7 @@ export default function Projects() {
           pin: true,
           anticipatePin: 1,
           pinSpacing: true,
+          invalidateOnRefresh: true,
         }
       })
 

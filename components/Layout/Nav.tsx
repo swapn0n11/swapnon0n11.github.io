@@ -79,6 +79,7 @@ export default function Nav() {
 
           {/* Mobile menu button */}
           <button
+            aria-label="Toggle menu"
             className={`nav-hamburger ${menuOpen ? 'open' : ''}`}
             onClick={() => setMenuOpen(!menuOpen)}
             data-cursor

@@ -7,6 +7,9 @@ export default function NoiseField() {
   const mountRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
+    
+    if (window.innerWidth < 768) return
+    
     const mount = mountRef.current!
     const W = window.innerWidth
     const H = window.innerHeight
@@ -189,6 +192,7 @@ export default function NoiseField() {
         inset: 0,
         zIndex: 0,
         pointerEvents: 'none',
+        display: typeof window !== 'undefined' && window.innerWidth < 768 ? 'none' : 'block'
       }}
     />
   )

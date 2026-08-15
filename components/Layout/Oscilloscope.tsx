@@ -6,6 +6,9 @@ export default function Oscilloscope() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
 
   useEffect(() => {
+
+    if (window.innerWidth < 768) return
+
     const canvas = canvasRef.current!
     const ctx = canvas.getContext('2d')!
 

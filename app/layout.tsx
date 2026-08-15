@@ -1,15 +1,24 @@
 import type { Metadata } from 'next'
 import { DM_Mono } from 'next/font/google'
+import dynamic from 'next/dynamic'
 import './globals.css'
 import CustomCursor from '@/components/Cursor/CustomCursor'
 import LenisProvider from '@/components/Layout/Lenisprovider'
-import NoiseField from '@/components/WebGL/NoiseField'
 import Nav from '@/components/Layout/Nav'
 import Footer from '@/components/Sections/Footer'
 import PageTransition from '@/components/Layout/PageTransition'
 import AppShell from '@/components/Layout/AppShell'
-import Oscilloscope from '@/components/Layout/Oscilloscope'
 import SignalStrength from '@/components/Layout/SignalStrength'
+
+const NoiseField = dynamic(() => import('@/components/WebGL/NoiseField'), {
+  ssr: false,
+  loading: () => null
+})
+
+const Oscilloscope = dynamic(() => import('@/components/Layout/Oscilloscope'), {
+  ssr: false,
+  loading: () => null
+})
 
 const dmMono = DM_Mono({
   weight: ['300', '400', '500'],
