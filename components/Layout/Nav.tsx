@@ -96,8 +96,8 @@ export default function Nav() {
           <div className="mobile-menu-inner">
             {[
               { href: '/', label: 'HOME' },
-              { href: '/projects', label: 'PROJECTS' },
-              { href: '/mail', label: 'CONTACT' },
+              { href: '#projects', label: 'VERIFIED SIGNALS' },
+              { href: '#contact', label: 'OPEN CHANNEL' },
               { href: '/card', label: 'CARD' },
             ].map(({ href, label }) => (
               <Link key={href} href={href} className="mobile-link" data-cursor>
