@@ -18,7 +18,7 @@
   --noise:   #0A0A0F;
   --static:  #1A1A24;
   --white:   #F0F0F0;
-  --muted:   #404055;
+  --muted:   #6B6B88;
   --mono:    #8888AA;
 
   --font-display: 'Satoshi', sans-serif;
@@ -28,6 +28,16 @@
   --text-large: clamp(2rem, 5vw, 4rem);
   --text-body:  1rem;
   --text-ui:    0.65rem;
+}
+
+@media (max-width: 768px) {
+  .hero-role { font-size: 0.75rem; }
+  .nav-link { font-size: 0.75rem; }
+  .signal-chip { font-size: 0.7rem; }
+  .pc-tag { font-size: 0.7rem; }
+  .stack-chip { font-size: 0.7rem; }
+  .contact-link-label { font-size: 0.7rem; }
+  .footer-copy { font-size: 0.7rem; }
 }
 
 html {
