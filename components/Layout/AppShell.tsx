@@ -2,6 +2,17 @@
 
 import { useEffect, useState } from 'react'
 import SignalIntro from './SignalIntro'
+import dynamic from 'next/dynamic'
+
+const NoiseField = dynamic(() => import('@/components/WebGL/NoiseField'), {
+  ssr: false,
+  loading: () => null
+})
+
+const Oscilloscope = dynamic(() => import('@/components/Layout/Oscilloscope'), {
+  ssr: false,
+  loading: () => null
+})
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
   const [ready, setReady] = useState(false)
@@ -27,6 +38,8 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <>
+      <NoiseField />
+      <Oscilloscope />
       {!ready && <SignalIntro onComplete={() => setReady(true)} />}
       <div style={{
         opacity: ready ? 1 : 0,
