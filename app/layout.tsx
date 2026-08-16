@@ -9,6 +9,8 @@ import Footer from '@/components/Sections/Footer'
 import PageTransition from '@/components/Layout/PageTransition'
 import AppShell from '@/components/Layout/AppShell'
 import SignalStrength from '@/components/Layout/SignalStrength'
+import NoiseField from '@/components/WebGL/NoiseField'
+
 
 const NoiseField = dynamic(() => import('@/components/WebGL/NoiseField'), {
   ssr: false,
