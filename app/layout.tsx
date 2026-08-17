@@ -8,6 +8,8 @@ import Footer from '@/components/Sections/Footer'
 import PageTransition from '@/components/Layout/PageTransition'
 import AppShell from '@/components/Layout/AppShell'
 import SignalStrength from '@/components/Layout/SignalStrength'
+import KonamiCode from '@/components/Easter/KonamiCode'
+import SecretTerminal from '@/components/Easter/SecretTerminal'
 
 const dmMono = DM_Mono({
   weight: ['300', '400', '500'],
@@ -44,6 +46,8 @@ export default function RootLayout({
         <CustomCursor />
         <SignalStrength />
         <Nav />
+        <KonamiCode />
+        <SecretTerminal />
         <LenisProvider>
           <AppShell>
             <PageTransition >
